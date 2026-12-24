@@ -10,3 +10,6 @@ wheels/
 .venv
 .env
 myReadme.txt
+
+# data
+data/
